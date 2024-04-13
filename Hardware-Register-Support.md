@@ -1,0 +1,3 @@
+  - `$FF00` -> `$FFFF` are hardware registers, handle them                       
+  - LY first, which seems to be VBlank state?                                    
+  - Moved all actual reads writes to a single function, fancy calls via wrappers
